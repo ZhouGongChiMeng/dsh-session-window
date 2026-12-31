@@ -1,0 +1,43 @@
+name: session-window CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      DSH_PYTHON: python3
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python Office libraries
+        run: python -m pip install --upgrade pip python-docx python-pptx
+
+      - name: Syntax + version gate
+        run: node scripts/check-syntax.mjs
+
+      - name: Default tests
+        run: node --test test/blocks.test.mjs test/platform.test.mjs test/view-service.test.mjs test/store.test.mjs test/view-files.test.mjs test/host-view-files.test.mjs test/video-chapters.test.mjs test/data-ops.test.mjs test/host-office-import.test.mjs test/media-cache.test.mjs test/media-store.test.mjs
+
+      - name: Real importer regression (optional tools skipped)
+        run: node scripts/real-regression.mjs --ci
+
+      - name: DOM e2e smoke (headless Edge when available; else skipped)
+        run: node scripts/e2e-smoke.mjs
+
+      - name: Interactive quiz e2e (headless Edge when available; else skipped)
+        run: node scripts/e2e-quiz.mjs
+
+      - name: Video interactive e2e (headless Edge + ffmpeg when available; else skipped)
+        run: node scripts/e2e-video.mjs

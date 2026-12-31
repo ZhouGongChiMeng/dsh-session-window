@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>会话视窗</title>
+<link rel="stylesheet" href="/assets/window.css">
+</head>
+<body>
+<div id="app" class="app" data-state="loading">
+  <header class="titlebar" id="titlebar">
+    <span class="titlebar-mark" aria-hidden="true"></span>
+    <div class="titlebar-title"><span id="titlebar-text">会话视窗</span></div>
+    <span id="titlebar-badge" class="titlebar-badge"></span>
+  </header>
+  <main id="main" class="main" tabindex="-1">
+    <div id="loading" class="loading">
+      <div class="spinner" aria-hidden="true"></div>
+      <div id="loading-text">正在打开视图…</div>
+    </div>
+    <div id="view" class="view" hidden></div>
+  </main>
+  <footer id="footer" class="footer" hidden>
+    <div class="footer-meta">
+      <input id="note-input" class="note-input" type="text" maxlength="1000" placeholder="补充说明（可选，随本次提交一起给 AI）" autocomplete="off" aria-label="给 AI 的补充说明">
+      <span id="footer-progress" class="footer-progress"></span>
+      <span id="footer-hint" class="footer-hint"></span>
+    </div>
+    <button id="submit-btn" class="btn-primary" type="button">提交</button>
+  </footer>
+</div>
+<script type="module" src="/assets/window.js"></script>
+</body>
+</html>

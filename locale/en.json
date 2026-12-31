@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Interactive session",
+    "description": "A global interactive session platform. The tool capability layer lets any preset create visual views, tables, charts and answerable forms and read submissions. The interactive strategy layer provides editable, copyable, bindable prompt strategies under Settings → Interactive session. Strategies are soft prompts only: they never intercept output, rewrite replies or affect Scene mode dependencies.",
+    "detail": "docs/DETAIL.md"
+  }
+}

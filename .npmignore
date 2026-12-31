@@ -1,0 +1,6 @@
+﻿# Never pack Python bytecode caches or local artifacts
+__pycache__/
+*.py[cod]
+*.asar
+*.tmp-*
+

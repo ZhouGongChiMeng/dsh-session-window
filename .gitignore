@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Local temp artifacts
+*.tmp-*
+
+# Packed asar artifacts
+test/*.asar

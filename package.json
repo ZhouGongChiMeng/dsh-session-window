@@ -1,0 +1,68 @@
+{
+  "name": "dsh-session-window",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Interactive session: a global conversation-layer platform for named views (charts, tables, diagrams, interactive forms with generic grading and timed submissions) saved as local .dshview.json view files and shown either in independent native Electron windows or in DSH's right sidebar, plus a prompt-strategy layer scoped by session, scene and agent preset.",
+  "scripts": {
+    "test": "node --test test/blocks.test.mjs test/platform.test.mjs test/view-service.test.mjs test/store.test.mjs test/view-files.test.mjs test/host-view-files.test.mjs test/video-chapters.test.mjs test/data-ops.test.mjs test/host-office-import.test.mjs test/media-cache.test.mjs test/media-store.test.mjs",
+    "coverage": "node --experimental-test-coverage --test test/blocks.test.mjs test/platform.test.mjs test/view-service.test.mjs test/store.test.mjs test/view-files.test.mjs test/host-view-files.test.mjs test/video-chapters.test.mjs test/data-ops.test.mjs test/host-office-import.test.mjs test/media-cache.test.mjs test/media-store.test.mjs",
+    "check": "node scripts/check-syntax.mjs",
+    "test:real": "node scripts/real-regression.mjs",
+    "e2e": "node scripts/e2e-smoke.mjs",
+    "e2e:quiz": "node scripts/e2e-quiz.mjs",
+    "e2e:video": "node scripts/e2e-video.mjs"
+  },
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZhouGongChiMeng/dsh-session-window.git"
+  },
+  "homepage": "https://github.com/ZhouGongChiMeng/dsh-session-window#readme",
+  "bugs": {
+    "url": "https://github.com/ZhouGongChiMeng/dsh-session-window/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2 || ^0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "host.js",
+    "host/*.js",
+    "host/*.py",
+    "client.js",
+    "window-host",
+    "web",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "cordis.patch.yml",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "visualization",
+    "interactive",
+    "quiz",
+    "window",
+    "forms"
+  ]
+}

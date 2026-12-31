@@ -1,0 +1,7 @@
+{
+  "name": "dsh-session-window-host",
+  "productName": "会话视窗",
+  "version": "0.1.0",
+  "private": true,
+  "main": "main.cjs"
+}
