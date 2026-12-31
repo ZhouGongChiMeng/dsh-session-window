@@ -86,5 +86,5 @@
 
 ## 7. 版本
 
-- 当前：**v1.0.0**（开源发布版，GitHub 公开仓库 `ZhouGongChiMeng/dsh-session-window`；Git tag `v1.0.0`；npm 尚未发布）。
+- 当前：**v1.0.0**（开源发布版，GitHub 公开仓库 `ZhouGongChiMeng/dsh-session-window`；Git tag `v1.0.0`；npm 已发布 `dsh-session-window@1.0.0`）。
 - 主线：通用交互式窗口/视图服务；Word/PPT 导入；原生展示块；自包含导出；媒体缓存管理；视频真实交互回归（2026-12-30）；错题回视频：`video-chapters-list` / `video-open` + 窗口 `focus/seek` 定位（2026-12-30）。

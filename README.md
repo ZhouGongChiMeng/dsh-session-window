@@ -1,6 +1,6 @@
 # 交互式会话 · dsh-session-window
 
-> 版本：**1.0.0**（MIT 开源发布版；GitHub 仓库 `ZhouGongChiMeng/dsh-session-window`；npm 包名 `dsh-session-window` 尚未发布）。
+> 版本：**1.0.0**（MIT 开源发布版；GitHub 仓库 `ZhouGongChiMeng/dsh-session-window`；npm 包 `dsh-session-window@1.0.0` 已发布）。
 > 当前能力、限制与测试的权威清单见 [docs/STATUS.md](docs/STATUS.md)；完整历史变更（v0.1 → v0.86）见 [docs/CHANGELOG.md](docs/CHANGELOG.md)；1.0.0 发布说明与升级/回退见 [docs/RELEASE.md](docs/RELEASE.md)。
 
 一个 DeepSeek Harness 全局插件：让 AI 把表格、图表、看板、可作答题目，以及 Word/PPT 文档内容放进**可拖出的独立原生窗口**（或 DSH 右侧栏）展示与交互，聊天里只留下一张短卡片。
@@ -22,7 +22,7 @@
 ```
 
 - 从 GitHub 获取：`git clone https://github.com/ZhouGongChiMeng/dsh-session-window.git`。
-- 从 npm 获取（可选，需先发布）：`dsh-session-window@1.0.0`。
+- 从 npm 获取：`npm install dsh-session-window@1.0.0`（或 DSH 插件管理器按包名安装）。
 - 兼容性：`engines.dsh: ^0.3.0-rc.2 || ^0.4.0-rc.1`（当前运行环境 DSH 0.4.0-rc.1 已验证）。
 - Office 导入依赖 DSH 自带 Python（python-docx / python-pptx）与 LibreOffice officeKit（仅旧 `.doc/.ppt` 预转换）；视频/字幕/图片/音频不依赖外部服务。
 - 安装后在任意会话里让 AI 使用 `session_view` 工具，例如：
@@ -93,4 +93,4 @@ npm run test:real    # 可选真实导入回归（--ci 跳过 WPS/ffmpeg）
 
 - Git 仓库：`https://github.com/ZhouGongChiMeng/dsh-session-window`（`main`；1.0.0 对应 tag `v1.0.0`）。
 - 许可证：MIT（见 `LICENSE`）。
-- 开源发布：源码与文档按 MIT 许可开源；npm 发布是可选的后续步骤（包名 `dsh-session-window`，见 [docs/RELEASE.md](docs/RELEASE.md) 的发布检查清单）。
+- 开源发布：源码与文档按 MIT 许可开源；npm 上已发布 `dsh-session-window@1.0.0`（https://www.npmjs.com/package/dsh-session-window）。
